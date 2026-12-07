@@ -1,0 +1,706 @@
+Set parameter Username
+Set parameter LicenseID to value 2889572
+Academic license - for non-commercial use only - expires 2027-11-29
+Set parameter Method to value 2
+Set parameter Crossover to value 1
+Set parameter BarConvTol to value 0.0001
+Set parameter Crossover to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 0.0001
+Gurobi Optimizer version 13.0.3 build v13.0.3rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 9 185H, instruction set [SSE2|AVX|AVX2]
+Thread count: 16 physical cores, 22 logical processors, using up to 22 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  0.0001
+Crossover  1
+
+Optimize a model with 2051249 rows, 1275078 columns and 5403658 nonzeros (Min)
+Model fingerprint: 0xbce3571d
+Model has 271059 linear objective coefficients
+Coefficient statistics:
+  Matrix range     [1e-03, 1e+06]
+  Objective range  [1e-04, 2e+12]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [2e-01, 1e+06]
+Warning: Model contains large objective coefficients
+         Consider reformulating model or setting NumericFocus parameter
+         to avoid numerical issues.
+
+Presolve removed 1167497 rows and 710064 columns
+Presolve time: 2.17s
+Presolved: 883752 rows, 571830 columns, 3119818 nonzeros
+
+Ordering time: 4.98s
+Elapsed ordering time = 9s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Elapsed ordering time = 30s
+Elapsed ordering time = 35s
+Elapsed ordering time = 40s
+Elapsed ordering time = 50s
+Elapsed ordering time = 50s
+Elapsed ordering time = 56s
+Elapsed ordering time = 60s
+Elapsed ordering time = 65s
+Elapsed ordering time = 70s
+Elapsed ordering time = 75s
+Elapsed ordering time = 80s
+Elapsed ordering time = 85s
+Elapsed ordering time = 90s
+Elapsed ordering time = 95s
+Elapsed ordering time = 100s
+Elapsed ordering time = 105s
+Elapsed ordering time = 110s
+Elapsed ordering time = 115s
+Elapsed ordering time = 120s
+Elapsed ordering time = 125s
+Elapsed ordering time = 130s
+Ordering time: 135.72s
+Elapsed ordering time = 136s
+Elapsed ordering time = 140s
+Ordering time: 141.08s
+
+Barrier statistics:
+ Dense cols : 1050
+ AA' NZ     : 8.935e+06
+ Factor NZ  : 3.985e+07 (roughly 1.0 GB of memory)
+ Factor Ops : 2.561e+10 (less than 1 second per iteration)
+ Threads    : 16
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   4.86315533e+22 -8.25807701e+22  2.56e+10 8.06e+12  8.82e+18   162s
+   1   7.90043022e+21 -7.18659729e+22  2.36e+10 6.05e+12  7.22e+18   162s
+   2   4.87822356e+22 -5.48518393e+22  1.74e+10 3.21e+12  4.63e+18   163s
+   3   2.95086331e+22 -4.23554348e+22  1.14e+10 1.19e+12  2.63e+18   163s
+   4   1.82648374e+22 -4.21600659e+22  6.93e+09 4.52e+11  1.52e+18   164s
+   5   1.19792351e+22 -3.08532518e+22  4.60e+09 1.69e+11  9.57e+17   164s
+   6   8.90617938e+21 -2.61862696e+22  3.39e+09 1.08e+11  7.06e+17   165s
+   7   6.72178481e+21 -2.07237416e+22  2.57e+09 3.93e+10  5.10e+17   165s
+   8   2.40204382e+21 -1.08957083e+22  8.85e+08 6.31e+09  1.79e+17   166s
+   9   1.64953466e+20 -4.12056684e+21  5.92e+07 1.04e+09  1.46e+16   167s
+  10   6.34594305e+19 -1.37769451e+21  2.27e+07 3.56e+08  5.47e+15   167s
+  11   4.80340130e+18 -1.16303447e+20  1.67e+06 2.29e+07  4.11e+14   167s
+  12   2.75359559e+18 -1.69101364e+19  9.48e+05 3.51e+05  1.87e+14   168s
+  13   2.57207889e+18 -1.58265446e+19  8.85e+05 2.86e+05  1.73e+14   168s
+  14   2.00616316e+18 -9.70229400e+18  6.91e+05 4.53e+04  1.10e+14   169s
+  15   1.58348912e+18 -7.45506066e+18  5.42e+05 1.36e+04  8.06e+13   170s
+  16   1.40074365e+18 -5.81487147e+18  4.79e+05 5.79e+03  6.31e+13   170s
+  17   2.63430370e+17 -4.02939447e+18  7.94e+04 1.61e+03  1.20e+13   170s
+  18   2.62559442e+17 -3.87582347e+18  7.91e+04 1.50e+03  1.18e+13   171s
+  19   2.55805694e+17 -3.48037171e+18  7.69e+04 1.23e+03  1.10e+13   172s
+  20   2.55475404e+17 -3.41325094e+18  7.67e+04 1.19e+03  1.09e+13   172s
+  21   2.47706334e+17 -2.80151170e+18  7.42e+04 8.00e+02  9.88e+12   173s
+  22   2.46787273e+17 -2.70552146e+18  7.39e+04 1.85e+00  9.73e+12   174s
+  23   2.42950563e+17 -2.60911162e+18  7.26e+04 1.73e+00  9.47e+12   174s
+  24   2.39812505e+17 -2.50928162e+18  7.16e+04 1.60e+00  9.23e+12   175s
+  25   2.35278617e+17 -2.35650670e+18  7.01e+04 1.41e+00  8.88e+12   176s
+  26   2.32696590e+17 -2.12951972e+18  6.93e+04 1.15e+00  8.49e+12   177s
+  27   2.23297992e+17 -2.10516146e+18  6.63e+04 1.12e+00  8.15e+12   177s
+  28   2.22092600e+17 -2.09908382e+18  6.59e+04 1.12e+00  8.10e+12   178s
+  29   2.21068312e+17 -2.06984662e+18  6.56e+04 1.09e+00  8.03e+12   179s
+  30   2.20570071e+17 -2.04044968e+18  6.54e+04 1.05e+00  7.98e+12   179s
+  31   2.20339077e+17 -2.02993809e+18  6.53e+04 1.04e+00  7.95e+12   180s
+  32   2.17057504e+17 -1.97337890e+18  6.43e+04 9.84e-01  7.77e+12   181s
+  33   2.16679728e+17 -1.92321163e+18  6.42e+04 9.35e-01  7.69e+12   181s
+  34   1.99144148e+17 -1.86295526e+18  5.86e+04 8.77e-01  7.06e+12   182s
+  35   1.93598161e+17 -1.76151604e+18  5.68e+04 7.84e-01  6.75e+12   183s
+  36   1.93359460e+17 -1.75611921e+18  5.67e+04 7.79e-01  6.74e+12   184s
+  37   1.93315294e+17 -1.75331344e+18  5.67e+04 7.77e-01  6.73e+12   184s
+  38   1.91094957e+17 -1.75199100e+18  1.60e+05 7.76e-01  6.66e+12   185s
+  39   1.91076918e+17 -1.75162524e+18  1.60e+05 7.75e-01  6.66e+12   186s
+  40   1.91009336e+17 -1.74913876e+18  1.60e+05 7.73e-01  6.66e+12   187s
+  41   1.90990750e+17 -1.74866615e+18  1.60e+05 7.72e-01  6.66e+12   187s
+  42   1.90978115e+17 -1.74471725e+18  1.60e+05 7.69e-01  6.65e+12   188s
+  43   1.90929069e+17 -1.74363353e+18  1.59e+05 7.68e-01  6.65e+12   189s
+  44   1.90820730e+17 -1.74067672e+18  1.59e+05 7.65e-01  6.64e+12   190s
+
+Barrier performed 44 iterations in 189.69 seconds (439.07 work units)
+Numerical trouble encountered
+
+Model may be infeasible or unbounded.  Consider using the
+homogeneous algorithm (through parameter 'BarHomogeneous')
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    3.4006012e+08   8.148580e+08   0.000000e+00    190s
+  115044    5.1517841e+08   2.007289e+09   0.000000e+00    195s
+  147668    5.1517878e+08   5.747761e+09   0.000000e+00    200s
+  169486    5.1517914e+08   4.506829e+09   0.000000e+00    205s
+  182554    5.1517937e+08   5.057734e+09   0.000000e+00    210s
+  194081    5.1517957e+08   5.459926e+09   0.000000e+00    215s
+  204034    5.1519032e+08   5.296339e+09   0.000000e+00    220s
+  215436    5.1528535e+08   8.475342e+09   0.000000e+00    225s
+  229355    5.1531778e+08   2.537681e+10   0.000000e+00    230s
+  260555    5.1548272e+08   1.510845e+10   0.000000e+00    235s
+  286599    5.1658001e+08   3.576640e+10   0.000000e+00    240s
+  308373    5.1715659e+08   2.255508e+10   0.000000e+00    245s
+  326882    5.1795366e+08   2.998750e+10   0.000000e+00    250s
+  346213    5.1886776e+08   1.038793e+11   0.000000e+00    255s
+  363151    5.2017833e+08   4.320464e+10   0.000000e+00    260s
+  378613    5.2103050e+08   4.037646e+11   0.000000e+00    265s
+  391870    5.2284605e+08   1.330683e+11   0.000000e+00    270s
+  408007    5.2510134e+08   5.945455e+12   0.000000e+00    275s
+  421772    5.2709288e+08   1.122146e+11   0.000000e+00    280s
+  433328    5.2973909e+08   6.707200e+11   0.000000e+00    285s
+  449111    5.3684094e+08   1.082425e+12   0.000000e+00    290s
+Warning: Markowitz tolerance tightened to 0.03125
+  465035    5.4066162e+08   4.531776e+10   0.000000e+00    295s
+  479312    5.4988669e+08   1.882128e+11   0.000000e+00    300s
+  493721    5.5515806e+08   1.391481e+11   0.000000e+00    305s
+  508062    5.5975359e+08   1.014862e+11   0.000000e+00    310s
+  522227    5.6297531e+08   1.139683e+11   0.000000e+00    315s
+  536885    5.7336494e+08   7.530565e+10   0.000000e+00    320s
+  553602    5.8902466e+08   1.979084e+11   0.000000e+00    325s
+  569416    5.9845650e+08   2.171460e+11   0.000000e+00    330s
+  583596    6.0326354e+08   7.553027e+10   0.000000e+00    335s
+  602322    6.0901429e+08   1.504935e+11   0.000000e+00    340s
+  618145    6.1964464e+08   2.564397e+11   0.000000e+00    345s
+  633824    6.2871849e+08   6.053883e+11   0.000000e+00    350s
+  647549    6.3114486e+08   3.541464e+11   0.000000e+00    355s
+  663007    6.4276860e+08   4.356184e+11   0.000000e+00    360s
+  677887    6.5069162e+08   1.469116e+11   0.000000e+00    365s
+  694666    6.5473023e+08   2.988974e+11   0.000000e+00    370s
+  711813    6.6087608e+08   1.267044e+11   0.000000e+00    375s
+  729154    6.6597746e+08   4.313069e+11   0.000000e+00    380s
+  746735    6.9943871e+08   3.018531e+11   0.000000e+00    385s
+  762480    7.0920741e+08   2.596905e+11   0.000000e+00    390s
+  781413    7.2016840e+08   1.378811e+11   0.000000e+00    395s
+  798487    7.2132237e+08   1.108507e+11   0.000000e+00    400s
+  814943    7.2290189e+08   2.798332e+11   0.000000e+00    405s
+  830251    7.2470696e+08   1.516508e+11   0.000000e+00    410s
+  849826    7.2623779e+08   1.484278e+11   0.000000e+00    415s
+  869133    7.2871718e+08   9.751033e+10   0.000000e+00    420s
+  896512    7.3329643e+08   1.375882e+11   0.000000e+00    425s
+  928585    7.3859348e+08   5.445570e+10   0.000000e+00    430s
+  956449    7.4509351e+08   8.518211e+10   0.000000e+00    435s
+  978623    7.4637112e+08   4.217166e+10   0.000000e+00    440s
+ 1000665    7.4921646e+08   2.614961e+10   0.000000e+00    445s
+ 1027929    7.5555324e+08   2.457954e+10   0.000000e+00    450s
+ 1052398    7.5654177e+08   1.435525e+11   0.000000e+00    455s
+ 1084113    7.5901526e+08   1.272455e+10   0.000000e+00    460s
+ 1107932    7.6058772e+08   8.996654e+09   0.000000e+00    465s
+ 1127701    7.6161049e+08   3.561839e+10   0.000000e+00    470s
+ 1154174    7.6292785e+08   3.848976e+09   0.000000e+00    475s
+ 1176450    7.6403731e+08   5.874464e+09   0.000000e+00    480s
+ 1204115    7.6688552e+08   1.163104e+10   0.000000e+00    485s
+ 1229161    7.6860778e+08   6.545412e+09   0.000000e+00    490s
+ 1255149    7.7002405e+08   2.779171e+09   0.000000e+00    495s
+ 1275744    7.7204833e+08   4.362353e+09   0.000000e+00    500s
+ 1300695    7.7364612e+08   2.728256e+09   0.000000e+00    506s
+ 1321151    7.7484141e+08   1.671173e+09   0.000000e+00    510s
+ 1345478    7.7685143e+08   2.631448e+09   0.000000e+00    516s
+ 1361968    7.7724313e+08   8.060752e+08   0.000000e+00    520s
+ 1384062    7.7796093e+08   8.497653e+09   0.000000e+00    525s
+ 1400343    7.7824603e+08   2.370609e+09   0.000000e+00    530s
+ 1413792    7.7902325e+08   1.152699e+09   0.000000e+00    535s
+ 1430742    7.7941384e+08   1.852449e+09   0.000000e+00    541s
+ 1445343    7.7982737e+08   1.258445e+09   0.000000e+00    546s
+ 1462335    7.8064788e+08   2.137204e+10   0.000000e+00    550s
+ 1484200    7.8134286e+08   1.190888e+09   0.000000e+00    555s
+ 1505186    7.8244252e+08   1.454659e+09   0.000000e+00    560s
+ 1517084    7.8268816e+08   6.151039e+08   0.000000e+00    565s
+ 1529816    7.8287053e+08   1.710304e+08   0.000000e+00    570s
+ 1544751    7.8300493e+08   7.703682e+08   0.000000e+00    575s
+ 1561198    7.8327372e+08   6.046577e+08   0.000000e+00    581s
+ 1577399    7.8351061e+08   1.827730e+09   0.000000e+00    585s
+ 1591649    7.8370009e+08   8.300710e+07   0.000000e+00    591s
+ 1601902    7.8385655e+08   1.366655e+08   0.000000e+00    595s
+ 1621205    7.8409958e+08   3.578372e+05   0.000000e+00    600s
+Crossover changed status from Numeric to Optimal
+
+Extra simplex iterations after uncrush: 1088
+ 1627947    7.8412695e+08   0.000000e+00   0.000000e+00    604s
+
+Solved in 1627947 iterations and 603.91 seconds (1009.71 work units)
+Optimal objective  7.841269499e+08
+
+User-callback calls 21609, time in user-callback 0.02 sec
+[ Info: 2026-11-29 20:28:19 Running case at H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes
+[ Info: 2026-11-29 20:28:20  ++ Loading user additions from user_additions
+[ Info: 2026-11-29 20:28:20  ++ Successfully loaded user additions.
+[ Info: 2026-11-29 20:28:21  ++ Added user assets: 0
+[ Info: 2026-11-29 20:28:53 Loading case from H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\system_data.json
+[ Info: 2026-11-29 20:28:53 Loading system data
+┌ Warning: 2026-11-29 20:28:56 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:56 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:57 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:57 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:58 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:58 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:59 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+┌ Warning: 2026-11-29 20:28:59 The first column of the CSV file must be 'Type' (got 'Period_Index')
+└ @ MacroEnergy H:\MacroEnergy.jl\src\load_inputs\load_csv_inputs.jl:62
+[ Info: 2026-11-29 20:28:59 Done loading system data. It took 5.95 seconds
+[ Info: 2026-11-29 20:28:59 Done loading case data. It took 5.96 seconds
+[ Info: 2026-11-29 20:28:59 *** Generating case ***
+[ Info: 2026-11-29 20:29:00 Configuring case
+[ Info: 2026-11-29 20:29:00  -- Setting solution algorithm
+[ Info: 2026-11-29 20:29:00  -- Solution algorithm set to MacroEnergy.Monolithic()
+[ Info: 2026-11-29 20:29:00  -- Setting expansion horizon
+[ Info: 2026-11-29 20:29:00  -- Expansion horizon set to MacroEnergy.PerfectForesight()
+[ Info: 2026-11-29 20:29:00 Generating systems
+[ Info: 2026-11-29 20:29:00 Generating system
+[ Info: 2026-11-29 20:29:01  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:14 Done generating system. It took 14.32 seconds
+[ Info: 2026-11-29 20:29:14 Generating system
+[ Info: 2026-11-29 20:29:15  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:16 Done generating system. It took 1.1 seconds
+[ Info: 2026-11-29 20:29:16 Generating system
+[ Info: 2026-11-29 20:29:16  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:16 Done generating system. It took 0.74 seconds
+[ Info: 2026-11-29 20:29:16 Generating system
+[ Info: 2026-11-29 20:29:17  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:17 Done generating system. It took 0.73 seconds
+[ Info: 2026-11-29 20:29:17 Generating system
+[ Info: 2026-11-29 20:29:18  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:18 Done generating system. It took 0.86 seconds
+[ Info: 2026-11-29 20:29:18 Generating system
+[ Info: 2026-11-29 20:29:18  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:19 Done generating system. It took 0.78 seconds
+[ Info: 2026-11-29 20:29:19 Generating system
+[ Info: 2026-11-29 20:29:19  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:19 Done generating system. It took 0.78 seconds
+[ Info: 2026-11-29 20:29:19 Generating system
+[ Info: 2026-11-29 20:29:20  ++ Added user commodities: 0 top-level, 0 subcommodities
+[ Info: 2026-11-29 20:29:20 Done generating system. It took 0.77 seconds
+[ Info: 2026-11-29 20:29:21  -- Discounting fixed costs for period 1
+[ Info: 2026-11-29 20:29:21  -- Computing retirement case for period 1
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 2
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 2
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 3
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 3
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 4
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 4
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 5
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 5
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 6
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 6
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 7
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 7
+[ Info: 2026-11-29 20:29:22  -- Discounting fixed costs for period 8
+[ Info: 2026-11-29 20:29:22  -- Computing retirement case for period 8
+[ Info: 2026-11-29 20:29:22 *** Done generating case. It took 22.12 seconds ***
+[ Info: 2026-11-29 20:29:22 *** Running simulation with Perfect Foresight expansion horizon and Monolithic solution algorithm ***
+[ Info: 2026-11-29 20:29:22 *** Generating monolithic model ***
+[ Info: 2026-11-29 20:29:22 Generating model
+[ Info: 2026-11-29 20:29:23  -- Period 1
+[ Info: 2026-11-29 20:29:23  -- Adding linking variables
+[ Info: 2026-11-29 20:29:24  -- Defining available capacity
+[ Info: 2026-11-29 20:29:25  -- Generating planning model
+[ Info: 2026-11-29 20:29:28  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:28  -- Available capacity in period 1 is being carried over to period 2
+[ Info: 2026-11-29 20:29:28 Skipping asset NR_biomass as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset NER_biomass as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset ER_biomass as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset WR_biomass as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset SR_biomass as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset NR_coal as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset NER_coal as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset ER_coal as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset WR_coal as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset SR_coal as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset NR_conventional_hydroelectric as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset NER_conventional_hydroelectric as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset ER_conventional_hydroelectric as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset WR_conventional_hydroelectric as it was not present in the previous period
+[ Info: 2026-11-29 20:29:28 Skipping asset SR_conventional_hydroelectric as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_NG_CCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_NG_CCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_NG_CCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_NG_CCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_NG_CCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_NG_OCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_NG_OCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_NG_OCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_NG_OCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_NG_OCGT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_nuclear_PHWR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_nuclear_PHWR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_nuclear_PHWR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_nuclear_PHWR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_nuclear_PHWR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_nuclear_SMR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_nuclear_SMR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_nuclear_SMR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_nuclear_SMR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_nuclear_SMR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_conventional_hydroelectric_small as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_conventional_hydroelectric_small as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_conventional_hydroelectric_small as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_conventional_hydroelectric_small as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_conventional_hydroelectric_small as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_2h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_2h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_2h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_2h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_2h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_4h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_4h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_4h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_4h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_4h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_6h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_6h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_6h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_6h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_6h_battery as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_pumpedhydro as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_pumpedhydro as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_pumpedhydro as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_pumpedhydro as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_pumpedhydro as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_to_ER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_to_NR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_to_WR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_to_NR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_to_NER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_to_ER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_to_ER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_to_WR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_to_SR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_to_WR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_to_SR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_to_ER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_to_NER as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_to_NR as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_solar_GM as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_solar_GM as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_solar_GM as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_solar_GM as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_solar_GM as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_solar_RT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_solar_RT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_solar_RT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_solar_RT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_solar_RT as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_offshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_offshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_offshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NR_onshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset NER_onshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset ER_onshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset WR_onshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29 Skipping asset SR_onshore_wind as it was not present in the previous period
+[ Info: 2026-11-29 20:29:29  -- Generating operational model
+[ Info: 2026-11-29 20:29:46  -- Period 2
+[ Info: 2026-11-29 20:29:46  -- Adding linking variables
+[ Info: 2026-11-29 20:29:46  -- Defining available capacity
+[ Info: 2026-11-29 20:29:46  -- Generating planning model
+[ Info: 2026-11-29 20:29:46  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:46  -- Available capacity in period 2 is being carried over to period 3
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_solar_GM_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_solar_GM_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_solar_GM_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_solar_GM_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_solar_GM_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_solar_RT_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_solar_RT_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_solar_RT_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_solar_RT_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_solar_RT_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_onshore_wind_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_onshore_wind_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_onshore_wind_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_onshore_wind_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_onshore_wind_2031 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46  -- Generating operational model
+[ Info: 2026-11-29 20:29:46  -- Period 3
+[ Info: 2026-11-29 20:29:46  -- Adding linking variables
+[ Info: 2026-11-29 20:29:46  -- Defining available capacity
+[ Info: 2026-11-29 20:29:46  -- Generating planning model
+[ Info: 2026-11-29 20:29:46  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:46  -- Available capacity in period 3 is being carried over to period 4
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_biomass_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_biomass_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_biomass_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_biomass_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_biomass_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_solar_GM_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_solar_GM_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_solar_GM_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_solar_GM_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_solar_GM_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_solar_RT_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_solar_RT_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_solar_RT_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_solar_RT_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_solar_RT_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_offshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_offshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_offshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NR_onshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset NER_onshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset ER_onshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset WR_onshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46 Skipping asset SR_onshore_wind_2041 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:46  -- Generating operational model
+[ Info: 2026-11-29 20:29:47  -- Period 4
+[ Info: 2026-11-29 20:29:47  -- Adding linking variables
+[ Info: 2026-11-29 20:29:47  -- Defining available capacity
+[ Info: 2026-11-29 20:29:47  -- Generating planning model
+[ Info: 2026-11-29 20:29:47  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:47  -- Available capacity in period 4 is being carried over to period 5
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_biomass_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_biomass_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_biomass_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_biomass_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_biomass_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_GM_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_GM_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_GM_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_GM_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_GM_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_RT_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_RT_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_RT_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_RT_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_RT_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_offshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_offshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_offshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_onshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_onshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_onshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_onshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_onshore_wind_2051 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47  -- Generating operational model
+[ Info: 2026-11-29 20:29:47  -- Period 5
+[ Info: 2026-11-29 20:29:47  -- Adding linking variables
+[ Info: 2026-11-29 20:29:47  -- Defining available capacity
+[ Info: 2026-11-29 20:29:47  -- Generating planning model
+[ Info: 2026-11-29 20:29:47  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:47  -- Available capacity in period 5 is being carried over to period 6
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_biomass_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_biomass_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_biomass_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_biomass_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_biomass_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_GM_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_GM_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_GM_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_GM_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_GM_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_RT_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_RT_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_RT_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_RT_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_RT_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_offshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_offshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_offshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_onshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_onshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_onshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_onshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_onshore_wind_2061 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47  -- Generating operational model
+[ Info: 2026-11-29 20:29:47  -- Period 6
+[ Info: 2026-11-29 20:29:47  -- Adding linking variables
+[ Info: 2026-11-29 20:29:47  -- Defining available capacity
+[ Info: 2026-11-29 20:29:47  -- Generating planning model
+[ Info: 2026-11-29 20:29:47  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:47  -- Available capacity in period 6 is being carried over to period 7
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_biomass_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_biomass_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_biomass_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_biomass_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_biomass_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_GM_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_GM_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_GM_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_GM_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_GM_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_solar_RT_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_solar_RT_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_solar_RT_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_solar_RT_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_solar_RT_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_offshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_offshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_offshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NR_onshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset NER_onshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset ER_onshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset WR_onshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47 Skipping asset SR_onshore_wind_2071 as it was not present in the previous period
+[ Info: 2026-11-29 20:29:47  -- Generating operational model
+[ Info: 2026-11-29 20:29:48  -- Period 7
+[ Info: 2026-11-29 20:29:48  -- Adding linking variables
+[ Info: 2026-11-29 20:29:48  -- Defining available capacity
+[ Info: 2026-11-29 20:29:48  -- Generating planning model
+[ Info: 2026-11-29 20:29:48  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:48  -- Available capacity in period 7 is being carried over to period 8
+[ Info: 2026-11-29 20:29:48  -- Generating operational model
+[ Info: 2026-11-29 20:29:48  -- Period 8
+[ Info: 2026-11-29 20:29:48  -- Adding linking variables
+[ Info: 2026-11-29 20:29:48  -- Defining available capacity
+[ Info: 2026-11-29 20:29:48  -- Generating planning model
+[ Info: 2026-11-29 20:29:48  -- Including age-based retirements
+[ Info: 2026-11-29 20:29:48  -- Generating operational model
+[ Info: 2026-11-29 20:29:50 Scaling constraints and RHS
+[ Info: 2026-11-29 20:29:55  -- Model generation complete, it took 33.026999950408936 seconds
+[ Info: 2026-11-29 20:40:08 Writing results for period 1
+[ Info: 2026-11-29 20:40:13 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\capacity.csv
+[ Info: 2026-11-29 20:40:22 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\costs.csv
+[ Info: 2026-11-29 20:40:22 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:25 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\costs_by_type.csv
+[ Info: 2026-11-29 20:40:25 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:25 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:25 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:25 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\capex.csv
+[ Info: 2026-11-29 20:40:25 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\flows.csv
+[ Info: 2026-11-29 20:40:27 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\non_served_demand.csv
+[ Info: 2026-11-29 20:40:27 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\storage_level.csv
+[ Info: 2026-11-29 20:40:28 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\curtailment.csv
+[ Info: 2026-11-29 20:40:28 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\time_weights.csv
+[ Info: 2026-11-29 20:40:28 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1
+[ Info: 2026-11-29 20:40:28 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1
+[ Info: 2026-11-29 20:40:29 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1
+[ Info: 2026-11-29 20:40:29 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:29 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_1\objective_value.csv
+[ Info: 2026-11-29 20:40:29 Writing results for period 2
+[ Info: 2026-11-29 20:40:29 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\capacity.csv
+[ Info: 2026-11-29 20:40:29 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\costs.csv
+[ Info: 2026-11-29 20:40:29 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:29 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\costs_by_type.csv
+[ Info: 2026-11-29 20:40:29 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:29 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:29 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:29 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\capex.csv
+[ Info: 2026-11-29 20:40:30 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\flows.csv
+[ Info: 2026-11-29 20:40:30 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\non_served_demand.csv
+[ Info: 2026-11-29 20:40:30 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\storage_level.csv
+[ Info: 2026-11-29 20:40:30 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\curtailment.csv
+[ Info: 2026-11-29 20:40:30 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\time_weights.csv
+[ Info: 2026-11-29 20:40:30 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2
+[ Info: 2026-11-29 20:40:30 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2
+[ Info: 2026-11-29 20:40:30 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2
+[ Info: 2026-11-29 20:40:30 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:30 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_2\objective_value.csv
+[ Info: 2026-11-29 20:40:30 Writing results for period 3
+[ Info: 2026-11-29 20:40:30 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\capacity.csv
+[ Info: 2026-11-29 20:40:30 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\costs.csv
+[ Info: 2026-11-29 20:40:30 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:30 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\costs_by_type.csv
+[ Info: 2026-11-29 20:40:30 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:30 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:30 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:30 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\capex.csv
+[ Info: 2026-11-29 20:40:30 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\flows.csv
+[ Info: 2026-11-29 20:40:30 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\non_served_demand.csv
+[ Info: 2026-11-29 20:40:31 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\storage_level.csv
+[ Info: 2026-11-29 20:40:31 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\curtailment.csv
+[ Info: 2026-11-29 20:40:31 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\time_weights.csv
+[ Info: 2026-11-29 20:40:31 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3
+[ Info: 2026-11-29 20:40:31 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3
+[ Info: 2026-11-29 20:40:31 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3
+[ Info: 2026-11-29 20:40:31 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:31 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_3\objective_value.csv
+[ Info: 2026-11-29 20:40:31 Writing results for period 4
+[ Info: 2026-11-29 20:40:31 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\capacity.csv
+[ Info: 2026-11-29 20:40:31 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\costs.csv
+[ Info: 2026-11-29 20:40:31 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:31 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\costs_by_type.csv
+[ Info: 2026-11-29 20:40:31 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:31 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:31 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:31 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\capex.csv
+[ Info: 2026-11-29 20:40:31 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\flows.csv
+[ Info: 2026-11-29 20:40:31 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\non_served_demand.csv
+[ Info: 2026-11-29 20:40:31 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\storage_level.csv
+[ Info: 2026-11-29 20:40:31 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\curtailment.csv
+[ Info: 2026-11-29 20:40:31 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\time_weights.csv
+[ Info: 2026-11-29 20:40:31 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4
+[ Info: 2026-11-29 20:40:31 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4
+[ Info: 2026-11-29 20:40:31 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4
+[ Info: 2026-11-29 20:40:31 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:31 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_4\objective_value.csv
+[ Info: 2026-11-29 20:40:31 Writing results for period 5
+[ Info: 2026-11-29 20:40:31 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\capacity.csv
+[ Info: 2026-11-29 20:40:31 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\costs.csv
+[ Info: 2026-11-29 20:40:31 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\costs_by_type.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:32 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\capex.csv
+[ Info: 2026-11-29 20:40:32 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\flows.csv
+[ Info: 2026-11-29 20:40:32 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\non_served_demand.csv
+[ Info: 2026-11-29 20:40:32 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\storage_level.csv
+[ Info: 2026-11-29 20:40:32 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\curtailment.csv
+[ Info: 2026-11-29 20:40:32 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\time_weights.csv
+[ Info: 2026-11-29 20:40:32 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5
+[ Info: 2026-11-29 20:40:32 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5
+[ Info: 2026-11-29 20:40:32 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5
+[ Info: 2026-11-29 20:40:32 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:32 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_5\objective_value.csv
+[ Info: 2026-11-29 20:40:32 Writing results for period 6
+[ Info: 2026-11-29 20:40:32 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\capacity.csv
+[ Info: 2026-11-29 20:40:32 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\costs.csv
+[ Info: 2026-11-29 20:40:32 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\costs_by_type.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:32 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:32 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\capex.csv
+[ Info: 2026-11-29 20:40:32 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\flows.csv
+[ Info: 2026-11-29 20:40:33 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\non_served_demand.csv
+[ Info: 2026-11-29 20:40:33 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\storage_level.csv
+[ Info: 2026-11-29 20:40:33 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\curtailment.csv
+[ Info: 2026-11-29 20:40:33 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\time_weights.csv
+[ Info: 2026-11-29 20:40:33 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6
+[ Info: 2026-11-29 20:40:33 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6
+[ Info: 2026-11-29 20:40:33 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6
+[ Info: 2026-11-29 20:40:33 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:33 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_6\objective_value.csv
+[ Info: 2026-11-29 20:40:33 Writing results for period 7
+[ Info: 2026-11-29 20:40:33 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\capacity.csv
+[ Info: 2026-11-29 20:40:33 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\costs.csv
+[ Info: 2026-11-29 20:40:33 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:33 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\costs_by_type.csv
+[ Info: 2026-11-29 20:40:33 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:33 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:33 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:33 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\capex.csv
+[ Info: 2026-11-29 20:40:33 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\flows.csv
+[ Info: 2026-11-29 20:40:34 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\non_served_demand.csv
+[ Info: 2026-11-29 20:40:34 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\storage_level.csv
+[ Info: 2026-11-29 20:40:34 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\curtailment.csv
+[ Info: 2026-11-29 20:40:34 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\time_weights.csv
+[ Info: 2026-11-29 20:40:34 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7
+[ Info: 2026-11-29 20:40:34 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7
+[ Info: 2026-11-29 20:40:34 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7
+[ Info: 2026-11-29 20:40:34 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:34 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_7\objective_value.csv
+[ Info: 2026-11-29 20:40:34 Writing results for period 8
+[ Info: 2026-11-29 20:40:34 Writing capacity results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\capacity.csv
+[ Info: 2026-11-29 20:40:34 Writing total discounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\costs.csv
+[ Info: 2026-11-29 20:40:34 Writing total undiscounted costs to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\undiscounted_costs.csv
+[ Info: 2026-11-29 20:40:34 Writing detailed discounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\costs_by_type.csv
+[ Info: 2026-11-29 20:40:34 Writing detailed discounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\costs_by_zone.csv
+[ Info: 2026-11-29 20:40:34 Writing detailed undiscounted costs by type to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\undiscounted_costs_by_type.csv
+[ Info: 2026-11-29 20:40:34 Writing detailed undiscounted costs by zone to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\undiscounted_costs_by_zone.csv
+[ Info: 2026-11-29 20:40:34 Writing CAPEX results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\capex.csv
+[ Info: 2026-11-29 20:40:34 Writing flow results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\flows.csv
+[ Info: 2026-11-29 20:40:34 Writing non-served demand results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\non_served_demand.csv
+[ Info: 2026-11-29 20:40:34 Writing storage level results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\storage_level.csv
+[ Info: 2026-11-29 20:40:35 Writing curtailment results to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\curtailment.csv
+[ Info: 2026-11-29 20:40:35 Writing time weights to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\time_weights.csv
+[ Info: 2026-11-29 20:40:35 Writing constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8
+[ Info: 2026-11-29 20:40:35 Writing balance constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8
+[ Info: 2026-11-29 20:40:35 Writing CO2 cap constraint dual values to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8
+[ Info: 2026-11-29 20:40:35 No CO2 cap constraints found to export
+[ Info: 2026-11-29 20:40:35 Writing objective value to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\results_period_8\objective_value.csv
+[ Info: 2026-11-29 20:40:35 Writing cross-period capacity summary to H:\NZI\electricity_fiveZ_2076_csv_Ref_ap_S2_FuelNodes\electricity_fiveZ_2076_csv_Ref_ap_S2_CoalLoad_PlanB_FuelNodes\results_001\capacity_summary.csv

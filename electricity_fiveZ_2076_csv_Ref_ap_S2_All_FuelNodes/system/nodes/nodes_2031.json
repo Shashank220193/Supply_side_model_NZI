@@ -1,0 +1,1511 @@
+{
+    "nodes": [
+        {
+            "type": "Electricity",
+            "global_data": {
+                "time_interval": "Electricity",                
+                "#BalanceConstraint": "Even though the default BalanceConstraint value changed to true in March/April 2026, we use explicit definitions for each node in this file for transparency and clarity.",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true                
+                },
+                "max_nsd": [
+                    1
+                ],
+                "price_nsd": [
+                    1200000
+                ],
+                "#currecncy": "Million Rupees, Source -> Macro Default 50,000 USD * currency exchange"
+            },
+            "instance_data": [
+                {
+                    "id": "load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ELECTRICITY_demand_NR",
+                            "path": "system/demand/ELECTRICITY/ELECTRICITY_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ELECTRICITY_demand_NER",
+                            "path": "system/demand/ELECTRICITY/ELECTRICITY_2031.csv"
+                        }
+                    }
+                },
+				{
+                    "id": "load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ELECTRICITY_demand_ER",
+                            "path": "system/demand/ELECTRICITY/ELECTRICITY_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ELECTRICITY_demand_WR",
+                            "path": "system/demand/ELECTRICITY/ELECTRICITY_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ELECTRICITY_demand_SR",
+                            "path": "system/demand/ELECTRICITY/ELECTRICITY_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "elec_NR",
+                    "location": "NR"
+                },
+                {
+                    "id": "elec_NER",
+                    "location": "NER"
+                },
+				{
+                    "id": "elec_ER",
+                    "location": "ER"
+                },
+                {
+                    "id": "elec_WR",
+                    "location": "WR"
+                },
+                {
+                    "id": "elec_SR",
+                    "location": "SR"
+                }
+            ]
+        },
+        {
+            "type": "NaturalGas",
+            "global_data": {
+                "time_interval": "NaturalGas",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "naturalgas_hub_NAT",
+                    "#note": "National natural gas hub = the only source of natural gas (no separate source node). seg1 = domestic, seg2 = import. Supplies the five regional load nodes through the X_naturalgas_pipeline links (pipeline transmission cost, loss and cap).",
+                    "#price_currencySource": "Million Rupees per MWh carrier, Source = PIER2.0 -> PEC_Info.csv",
+                    "#id": "seg1 = domestic, seg2 = import <_ PEC_ProdImpConstraints.csv",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.00336976,
+                            "min": 0,
+                            "max": 255887604
+                        },
+                        "segment2": {
+                            "price": 0.004253593,
+                            "min": 0,
+                            "max": 2093400017
+                        }
+                    }
+                }
+            ]
+                    
+        },
+        {
+            "type": "NaturalGas",
+            "global_data": {
+                "time_interval": "NaturalGas",
+                "#note": "Regional natural gas nodes: carry the regional demand (power and non-power) and supply the gas of the regional power plants (fuel_start_vertex) and the other users at no cost. Supplied only from naturalgas_hub_NAT through the X_naturalgas_pipeline links. Non-served demand uses the PIER UnmetDemandValue (714000 million Rs per unit = 0.068214388 million Rs/MWh).",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true
+                },
+                "max_nsd": [1],
+                "price_nsd": [0.068214388]
+            },
+            "instance_data": [
+                {
+                    "id": "naturalgas_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NATGAS_demand_NR",
+                            "path": "system/demand/NATGAS/NATGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naturalgas_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NATGAS_demand_NER",
+                            "path": "system/demand/NATGAS/NATGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naturalgas_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NATGAS_demand_ER",
+                            "path": "system/demand/NATGAS/NATGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naturalgas_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NATGAS_demand_WR",
+                            "path": "system/demand/NATGAS/NATGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naturalgas_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NATGAS_demand_SR",
+                            "path": "system/demand/NATGAS/NATGAS_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+                {
+            "type": "Coal",
+            "global_data": {
+                "time_interval": "Coal",
+                "#price_currencySource": "Million Rupees per MWh carrier, Source = PIER2.0 -> PEC_Info.csv",
+                "#id": "seg1 = domestic statewise, seg2 = import <- PEC_ProdImpConstraints.csv. PIER2.0 provides coal at a state level. Plan B: five regional sources; the national caps of this period are split between regions in the proportions of PEC_ProdImpConstraints.csv (MaxDomesticProd, MaxImport) for data year 2030 (previous year of the period; 2051-2076 reuse the 2040 split); imports only in ER, WR, SR.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "coal_source_NR",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.000326800,
+                            "min": 0,
+                            "max": 191133069
+                        },
+                        "segment2": {
+                            "price": 0.001672168,
+                            "min": 0,
+                            "max": 0
+                        }
+                    }
+                },
+                {
+                    "id": "coal_source_NER",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.000326800,
+                            "min": 0,
+                            "max": 0
+                        },
+                        "segment2": {
+                            "price": 0.001672168,
+                            "min": 0,
+                            "max": 0
+                        }
+                    }
+                },
+                {
+                    "id": "coal_source_ER",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.000326800,
+                            "min": 0,
+                            "max": 2786429046
+                        },
+                        "segment2": {
+                            "price": 0.001672168,
+                            "min": 0,
+                            "max": 942030007
+                        }
+                    }
+                },
+                {
+                    "id": "coal_source_WR",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.000326800,
+                            "min": 0,
+                            "max": 2833690835
+                        },
+                        "segment2": {
+                            "price": 0.001672168,
+                            "min": 0,
+                            "max": 942030008
+                        }
+                    }
+                },
+                {
+                    "id": "coal_source_SR",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.000326800,
+                            "min": 0,
+                            "max": 456773774
+                        },
+                        "segment2": {
+                            "price": 0.001672168,
+                            "min": 0,
+                            "max": 942030008
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Coal",
+            "global_data": {
+                "time_interval": "Coal",
+                "#note": "Regional coal nodes: carry the thermal coal demand and also supply the fuel of the regional coal power plants (their fuel_start_vertex points here). Supplied from the regional source coal_source_X through the X_coal_distribution link, and from other regions through the coal_X_to_Y transfer links. Non-served demand uses the PIER UnmetDemandValue (25400 million Rs per unit = 0.005314058 million Rs/MWh).",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true
+                },
+                "max_nsd": [1],
+                "price_nsd": [0.005314058]
+            },
+            "instance_data": [
+                {
+                    "id": "coal_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "THERMAL_COAL_demand_NR",
+                            "path": "system/demand/THERMAL_COAL/THERMAL_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coal_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "THERMAL_COAL_demand_NER",
+                            "path": "system/demand/THERMAL_COAL/THERMAL_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coal_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "THERMAL_COAL_demand_ER",
+                            "path": "system/demand/THERMAL_COAL/THERMAL_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coal_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "THERMAL_COAL_demand_WR",
+                            "path": "system/demand/THERMAL_COAL/THERMAL_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coal_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "THERMAL_COAL_demand_SR",
+                            "path": "system/demand/THERMAL_COAL/THERMAL_COAL_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Uranium",
+            "global_data": {
+                "time_interval": "Uranium",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "uranium_source",
+                    "#price_currencySource": "Million Rupees per MWh carrier,, Source = TBD, PIER2.0 places no cost on Uranium",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.00001,
+                            "min": 0,
+                            "max": 100000000
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Biomass_Waste",
+            "global_data": {
+                "time_interval": "Biomass",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "biomass_waste_hub_NAT",
+                    "#note": "National biomass waste hub = the only source of this fuel (PIER balances it at MODELGEOGRAPHY level). It supplies the five regional load nodes through the X_biomass_waste_transit links.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. seg1 = domestic, seg2 = import (no import limit in PIER) <- PEC_Fuel_cost_2024-76.csv / PIER2.0 PEC_Info.csv.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.002492496,
+                            "min": 0,
+                            "max": 663491505
+                        },
+                        "segment2": {
+                            "price": 0.002492500,
+                            "min": 0,
+                            "max": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Biomass_Waste",
+            "global_data": {
+                "time_interval": "Biomass",
+                "#note": "Regional biomass waste nodes: carry the regional demand (power and non-power) and supply the fuel of the regional power plants (fuel_start_vertex) and the other users at no cost. Supplied only from biomass_waste_hub_NAT through the X_biomass_waste_transit links. Non-served demand uses the PIER UnmetDemandValue (233000 million Rs per unit = 0.061455196 million Rs/MWh).",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true
+                },
+                "max_nsd": [1],
+                "price_nsd": [0.061455196]
+            },
+            "instance_data": [
+                {
+                    "id": "biomass_waste_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_WASTE_demand_NR",
+                            "path": "system/demand/BIOMASS_WASTE/BIOMASS_WASTE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_waste_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_WASTE_demand_NER",
+                            "path": "system/demand/BIOMASS_WASTE/BIOMASS_WASTE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_waste_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_WASTE_demand_ER",
+                            "path": "system/demand/BIOMASS_WASTE/BIOMASS_WASTE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_waste_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_WASTE_demand_WR",
+                            "path": "system/demand/BIOMASS_WASTE/BIOMASS_WASTE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_waste_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_WASTE_demand_SR",
+                            "path": "system/demand/BIOMASS_WASTE/BIOMASS_WASTE_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+                {
+            "type": "Biomass",
+            "global_data": {
+                "time_interval": "Biomass",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "biomass_hub_NAT",
+                    "#note": "National biomass hub = the only source of this fuel (PIER balances it at MODELGEOGRAPHY level). It supplies the five regional load nodes through the X_biomass_transit links.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. seg1 = domestic, seg2 = import (no import limit in PIER) <- PEC_Fuel_cost_2024-76.csv / PIER2.0 PEC_Info.csv.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.001314892,
+                            "min": 0,
+                            "max": 1167000009
+                        },
+                        "segment2": {
+                            "price": 0.001314900,
+                            "min": 0,
+                            "max": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Biomass",
+            "global_data": {
+                "time_interval": "Biomass",
+                "#note": "Regional biomass nodes: carry the regional demand (power and non-power) and supply the fuel of the regional power plants (fuel_start_vertex) and the other users at no cost. Supplied only from biomass_hub_NAT through the X_biomass_transit links. Non-served demand uses the PIER UnmetDemandValue (140000 million Rs per unit = 0.032390746 million Rs/MWh).",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true
+                },
+                "max_nsd": [1],
+                "price_nsd": [0.032390746]
+            },
+            "instance_data": [
+                {
+                    "id": "biomass_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_demand_NR",
+                            "path": "system/demand/BIOMASS/BIOMASS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_demand_NER",
+                            "path": "system/demand/BIOMASS/BIOMASS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_demand_ER",
+                            "path": "system/demand/BIOMASS/BIOMASS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_demand_WR",
+                            "path": "system/demand/BIOMASS/BIOMASS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biomass_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOMASS_demand_SR",
+                            "path": "system/demand/BIOMASS/BIOMASS_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Biogas",
+            "global_data": {
+                "time_interval": "Biogas",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "biogas_hub_NAT",
+                    "#note": "National biogas hub = the only source of this fuel (PIER balances it at MODELGEOGRAPHY level). It supplies the five regional load nodes through the X_biogas_transit links.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. seg1 = domestic, seg2 = import <- PEC_Fuel_cost_2024-76.csv (data year 2030); resource limits in MWh at the PIER energy density (22.8 PJ per unit).",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.011148800,
+                            "min": 0,
+                            "max": 551000004
+                        },
+                        "segment2": {
+                            "price": 0.011148800,
+                            "min": 0,
+                            "max": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Biogas",
+            "global_data": {
+                "time_interval": "Biogas",
+                "#note": "Regional biogas nodes: carry the regional demand (power and non-power) and supply the fuel of the regional power plants (fuel_start_vertex) and the other users at no cost. Supplied only from biogas_hub_NAT through the X_biogas_transit links. Non-served demand uses the PIER UnmetDemandValue (1300000 million Rs per unit = 0.205263158 million Rs/MWh).",
+                "constraints": {
+                    "MaxNonServedDemandConstraint": true,
+                    "MaxNonServedDemandPerSegmentConstraint": true,
+                    "BalanceConstraint": true
+                },
+                "max_nsd": [1],
+                "price_nsd": [0.205263158]
+            },
+            "instance_data": [
+                {
+                    "id": "biogas_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOGAS_demand_NR",
+                            "path": "system/demand/BIOGAS/BIOGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biogas_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOGAS_demand_NER",
+                            "path": "system/demand/BIOGAS/BIOGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biogas_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOGAS_demand_ER",
+                            "path": "system/demand/BIOGAS/BIOGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biogas_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOGAS_demand_WR",
+                            "path": "system/demand/BIOGAS/BIOGAS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "biogas_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "BIOGAS_demand_SR",
+                            "path": "system/demand/BIOGAS/BIOGAS_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Crude",
+            "global_data": {
+                "time_interval": "Crude",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "crude_hub_NAT",
+                    "#note": "National crude oil hub = the only source of this fuel (PIER balances it at MODELGEOGRAPHY level). It supplies the five regional load nodes through the X_crude_transit links.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. seg1 = domestic, seg2 = import <- PEC_Fuel_cost_2024-76.csv (data year 2030); resource limits in MWh at the PIER energy density (43.12404 PJ per unit).",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.008787300,
+                            "min": 0,
+                            "max": 382168839
+                        },
+                        "segment2": {
+                            "price": 0.009288100,
+                            "min": 0,
+                            "max": 3953037032
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Crude",
+            "global_data": {
+                "time_interval": "Crude",
+                "#note": "Regional crude oil nodes: no consumers are modelled yet (no refineries); placeholder nodes supplied only from crude_hub_NAT through the X_crude_transit links.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "crude_load_NR"
+                },
+                {
+                    "id": "crude_load_NER"
+                },
+                {
+                    "id": "crude_load_ER"
+                },
+                {
+                    "id": "crude_load_WR"
+                },
+                {
+                    "id": "crude_load_SR"
+                }
+            ]
+        },
+        {
+            "type": "CokingCoal",
+            "global_data": {
+                "time_interval": "CokingCoal",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "coking_coal_hub_NAT",
+                    "#note": "National coking coal hub = the only source of this fuel. Supplies the five regional load nodes through the X_coking_coal_transit links. Added 2026-11-26 (national-hub layout chosen by user; PEC file gives supply by region and NR has demand but no supply).",
+                    "#price_currencySource": "Million Rupees per MWh carrier <- 0_India5region_PIERinfo2041.xlsx, data year 2030. seg1 = domestic: PEC_Info (DomesticPrice * (1 + AVTaxOHDom) + FixedTaxOHDom) Rs/t / (20.55566931 PJ/Mt * 277777.78 MWh/PJ / 1e6) / 1e6; max = sum of regional PEC_ProdImpConstraints MaxDomesticProd Mt * 20.55566931 PJ/Mt * 277777.78. seg2 = import: (ImportPrice * (1 + AVTaxOHImp) + FixedTaxOHImp) Rs/t at ImpEnergyDensity 24.17925129 PJ/Mt; max = sum of regional MaxImport Mt * 24.17925129 PJ/Mt * 277777.78. SAME VALUE SYSTEM AS THERMAL COAL coal_source hubs (data years 2023, 2024, 2030, 2040, 2050, 2060, 2070, 2076; after 2041 the 2040->2041 annual change is continued), FULL PRECISION. Applied 2026-11-29. max is in MWh but MacroEnergy applies it per time step (FINDINGS K2).",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.0006598058770946315,
+                            "min": 0,
+                            "max": 98812203.86266011
+                        },
+                        "segment2": {
+                            "price": 0.003392267591580172,
+                            "min": 0,
+                            "max": 2014937623.6195009
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "CokingCoal",
+            "global_data": {
+                "time_interval": "CokingCoal",
+                "#note": "Regional coking coal nodes: carry the regional non-power demand (system/demand/COKING_COAL/). Supplied only from coking_coal_hub_NAT through the X_coking_coal_transit links. No non-served demand (no PIER UnmetDemandValue for this fuel). Added 2026-11-26.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "coking_coal_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "COKING_COAL_demand_NR",
+                            "path": "system/demand/COKING_COAL/COKING_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coking_coal_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "COKING_COAL_demand_NER",
+                            "path": "system/demand/COKING_COAL/COKING_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coking_coal_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "COKING_COAL_demand_ER",
+                            "path": "system/demand/COKING_COAL/COKING_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coking_coal_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "COKING_COAL_demand_WR",
+                            "path": "system/demand/COKING_COAL/COKING_COAL_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "coking_coal_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "COKING_COAL_demand_SR",
+                            "path": "system/demand/COKING_COAL/COKING_COAL_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Petcoke",
+            "global_data": {
+                "time_interval": "Petcoke",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "petcoke_hub_NAT",
+                    "#note": "National petcoke hub = the only source of this fuel. Supplies the five regional load nodes through the X_petcoke_transit links. Added 2026-11-26.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info PETCOKE INDIA, data year 2030: (ImportPrice * (1 + AVTaxOHImp) + FixedTaxOHImp) Rs/t / 9.027778 MWh/t (32.5 GJ/t) / 1e6. NCV 32.5 GJ/t derived from the workbook emission factor (IPCC 2006 defaults, AR5 GWP). Domestic refinery supply not modelled (user: import price + tax). max = DEC_ImpConstraints MaxImport Mt * 32.5 PJ/Mt * 277777.78 MWh/PJ (annual MWh as the existing hubs; applied per time step, FINDINGS K2, does not bind). Data years as thermal coal up to 2041 (2024, 2024, 2030, 2040), then 2041 HELD FLAT for 2051-2076 (user 2026-11-29: no extrapolated trend for ATF/petcoke). FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.0021221397064838054,
+                            "min": 0,
+                            "max": 140033816.0369372
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Petcoke",
+            "global_data": {
+                "time_interval": "Petcoke",
+                "#note": "Regional petcoke nodes: carry the regional non-power demand (system/demand/PETCOKE/). Supplied only from petcoke_hub_NAT through the X_petcoke_transit links. No non-served demand (no PIER UnmetDemandValue for this fuel). Added 2026-11-26.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "petcoke_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PETCOKE_demand_NR",
+                            "path": "system/demand/PETCOKE/PETCOKE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "petcoke_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PETCOKE_demand_NER",
+                            "path": "system/demand/PETCOKE/PETCOKE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "petcoke_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PETCOKE_demand_ER",
+                            "path": "system/demand/PETCOKE/PETCOKE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "petcoke_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PETCOKE_demand_WR",
+                            "path": "system/demand/PETCOKE/PETCOKE_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "petcoke_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PETCOKE_demand_SR",
+                            "path": "system/demand/PETCOKE/PETCOKE_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "ATF",
+            "global_data": {
+                "time_interval": "ATF",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "atf_hub_NAT",
+                    "#note": "National ATF (aviation turbine fuel) hub = the only source of this fuel. Supplies the five regional load nodes through the X_atf_transit links. Added 2026-11-26.",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info ATF INDIA, data year 2030: (ImportPrice * (1 + AVTaxOHImp) + FixedTaxOHImp) Rs/t / 12.305556 MWh/t (44.3 GJ/t) / 1e6. NCV 44.3 GJ/t derived from the workbook emission factor (IPCC 2006 defaults, AR5 GWP) - equals the MS (petrol) factor; IPCC jet kerosene NCV would be 44.1. Domestic refinery supply not modelled (user: import price + tax). No max: the workbook has no ATF import or supply limit. Data years as thermal coal up to 2041 (2024, 2024, 2030, 2040), then 2041 HELD FLAT for 2051-2076 (user 2026-11-29: no extrapolated trend for ATF/petcoke). FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.00949664794356632,
+                            "min": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "ATF",
+            "global_data": {
+                "time_interval": "ATF",
+                "#note": "Regional ATF (aviation turbine fuel) nodes: carry the regional non-power demand (system/demand/ATF/). Supplied only from atf_hub_NAT through the X_atf_transit links. No non-served demand (no PIER UnmetDemandValue for this fuel). Added 2026-11-26.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "atf_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ATF_demand_NR",
+                            "path": "system/demand/ATF/ATF_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "atf_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ATF_demand_NER",
+                            "path": "system/demand/ATF/ATF_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "atf_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ATF_demand_ER",
+                            "path": "system/demand/ATF/ATF_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "atf_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ATF_demand_WR",
+                            "path": "system/demand/ATF/ATF_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "atf_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ATF_demand_SR",
+                            "path": "system/demand/ATF/ATF_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "EthaneFeed",
+            "global_data": {
+                "time_interval": "EthaneFeed",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ethane_feed_hub_NAT",
+                    "#note": "National ethane feedstock hub = the only source of this fuel. Supplies the five regional load nodes through the X_ethane_feed_transit links. Added 2026-11-26.",
+                    "#price_currencySource": "PLACEHOLDER - no source data on H: (2026-11-26): no price, resource limit or energy density for this fuel in PEC_Fuel_cost_2024-76.csv or the PIER info workbook. One segment, price 0, no max (= unlimited, MacroEnergy default Inf). Replace when data is available.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0,
+                            "min": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "EthaneFeed",
+            "global_data": {
+                "time_interval": "EthaneFeed",
+                "#note": "Regional ethane feedstock nodes: carry the regional non-power demand (system/demand/ETHANE_FEED/). Supplied only from ethane_feed_hub_NAT through the X_ethane_feed_transit links. No non-served demand (no PIER UnmetDemandValue for this fuel). Added 2026-11-26.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ethane_feed_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ETHANE_FEED_demand_NR",
+                            "path": "system/demand/ETHANE_FEED/ETHANE_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ethane_feed_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ETHANE_FEED_demand_NER",
+                            "path": "system/demand/ETHANE_FEED/ETHANE_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ethane_feed_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ETHANE_FEED_demand_ER",
+                            "path": "system/demand/ETHANE_FEED/ETHANE_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ethane_feed_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ETHANE_FEED_demand_WR",
+                            "path": "system/demand/ETHANE_FEED/ETHANE_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ethane_feed_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "ETHANE_FEED_demand_SR",
+                            "path": "system/demand/ETHANE_FEED/ETHANE_FEED_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "Electricity",
+            "global_data": {
+                "time_interval": "Electricity",
+                "#BalanceConstraint": "This is defined as false, as Macro we are not interested in tracking water supply yet, and the hydropower asset is also not ready to do so.",
+                "constraints": {
+                    "BalanceConstraint": false
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "hydro_source"
+                }
+            ]
+        },
+        {
+            "type": "CO2",
+            "global_data": {
+                "time_interval": "CO2"
+            },
+            "instance_data": [
+                {
+                    "id": "co2_sink",
+                    "#id": "name for uncontrolled CO2 emitted to air",
+                    "#CO2CapConstraint_limit": "100,000 tpa in rhs_policy is the value above which the model pays a price for every t CO2 over that limit",
+                    "#CO2CapConstraint_price": "x Rs per tonne in price unmet policy is amount that model pays for every tCO2 over limit set in rhs_policy",
+                    "#BalanceConstraint": "This is defined as false, as CO2 arises from combustion of other resources, and Macro already explicitly tracks its supply.",
+                    "constraints": {
+                        "BalanceConstraint": false,
+                        "CO2CapConstraint": false
+                    },
+                    "rhs_policy": {
+                        "CO2CapConstraint": 100000
+                    },
+                    "price_unmet_policy": {
+                        "CO2CapConstraint": 0
+                    }
+                }
+            ]
+        },
+        {
+            "type": "MS",
+            "global_data": {
+                "time_interval": "MS",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ms_hub_NAT",
+                    "#note": "National MS (motor spirit / petrol) hub = the only source of this fuel. Supplies the five regional load nodes through the X_ms_transit links. Added 2026-12-02 (same hub-transit-load pattern as ATF and petcoke).",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info MS INDIA, data year 2030: (ImportPrice 87902.41136 * (1 + AVTaxOHImp 0.025) + FixedTaxOHImp 26892.86) Rs/t / 11.416666758000002 MWh/t (41.1 GJ/t, PIER PhysicalDerivedCarriers energy density) / 1e6. Domestic refinery supply not modelled (import price + tax, same as ATF and petcoke). max = DEC_ImpConstraints MaxImport 5 Mt * 41.1 PJ/Mt * 277777.78 MWh/PJ (annual MWh as the existing hubs; applied per time step, FINDINGS K2, does not bind). Data years as ATF/petcoke: 2024, 2024, 2030, 2040, then 2041 held flat for 2051-2076. FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.010247547215304293,
+                            "min": 0, "max": 57083333.790000007
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "MS",
+            "global_data": {
+                "time_interval": "MS",
+                "#note": "Regional MS (motor spirit / petrol) nodes: carry the regional non-power demand (system/demand/MS/). Supplied only from ms_hub_NAT through the X_ms_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ms_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "MS_demand_NR",
+                            "path": "system/demand/MS/MS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ms_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "MS_demand_NER",
+                            "path": "system/demand/MS/MS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ms_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "MS_demand_ER",
+                            "path": "system/demand/MS/MS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ms_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "MS_demand_WR",
+                            "path": "system/demand/MS/MS_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ms_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "MS_demand_SR",
+                            "path": "system/demand/MS/MS_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "HSD",
+            "global_data": {
+                "time_interval": "HSD",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "hsd_hub_NAT",
+                    "#note": "National HSD (high speed diesel) hub = the only source of this fuel. Supplies the five regional load nodes through the X_hsd_transit links. Added 2026-12-02 (same hub-transit-load pattern as ATF and petcoke).",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info HSD INDIA, data year 2030: (ImportPrice 85126.06507 * (1 + AVTaxOHImp 0.025) + FixedTaxOHImp 19118) Rs/t / 12.037050096296399 MWh/t (43.33338 GJ/t, PIER PhysicalDerivedCarriers energy density) / 1e6. Domestic refinery supply not modelled (import price + tax, same as ATF and petcoke). max = DEC_ImpConstraints MaxImport 5 Mt * 43.33338 PJ/Mt * 277777.78 MWh/PJ (annual MWh as the existing hubs; applied per time step, FINDINGS K2, does not bind). Data years as ATF/petcoke: 2024, 2024, 2030, 2040, then 2041 held flat for 2051-2076. FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.00883706687649983,
+                            "min": 0, "max": 60185250.481482007
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "HSD",
+            "global_data": {
+                "time_interval": "HSD",
+                "#note": "Regional HSD (high speed diesel) nodes: carry the regional non-power demand (system/demand/HSD/). Supplied only from hsd_hub_NAT through the X_hsd_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "hsd_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "HSD_demand_NR",
+                            "path": "system/demand/HSD/HSD_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "hsd_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "HSD_demand_NER",
+                            "path": "system/demand/HSD/HSD_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "hsd_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "HSD_demand_ER",
+                            "path": "system/demand/HSD/HSD_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "hsd_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "HSD_demand_WR",
+                            "path": "system/demand/HSD/HSD_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "hsd_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "HSD_demand_SR",
+                            "path": "system/demand/HSD/HSD_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "LPG",
+            "global_data": {
+                "time_interval": "LPG",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "lpg_hub_NAT",
+                    "#note": "National LPG hub = the only source of this fuel. Supplies the five regional load nodes through the X_lpg_transit links. Added 2026-12-02 (same hub-transit-load pattern as ATF and petcoke).",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info LPG INDIA, data year 2030: (ImportPrice 53453.31676 * (1 + AVTaxOHImp 0.05) + FixedTaxOHImp 0) Rs/t / 13.1419001051352 MWh/t (47.31084 GJ/t, PIER PhysicalDerivedCarriers energy density) / 1e6. Domestic refinery supply not modelled (import price + tax, same as ATF and petcoke). max = DEC_ImpConstraints MaxImport 23.98253856 Mt * 47.31084 PJ/Mt * 277777.78 MWh/PJ (annual MWh as the existing hubs; applied per time step, FINDINGS K2, does not bind). Data years as ATF/petcoke: 2024, 2024, 2030, 2040, then 2041 held flat for 2051-2076. FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.0042707661866999555,
+                            "min": 0, "max": 315176126.023073
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "LPG",
+            "global_data": {
+                "time_interval": "LPG",
+                "#note": "Regional LPG nodes: carry the regional non-power demand (system/demand/LPG/). Supplied only from lpg_hub_NAT through the X_lpg_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "lpg_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "LPG_demand_NR",
+                            "path": "system/demand/LPG/LPG_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "lpg_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "LPG_demand_NER",
+                            "path": "system/demand/LPG/LPG_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "lpg_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "LPG_demand_ER",
+                            "path": "system/demand/LPG/LPG_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "lpg_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "LPG_demand_WR",
+                            "path": "system/demand/LPG/LPG_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "lpg_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "LPG_demand_SR",
+                            "path": "system/demand/LPG/LPG_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "PPOther",
+            "global_data": {
+                "time_interval": "PPOther",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "pp_other_hub_NAT",
+                    "#note": "National other petroleum products (PP_OTHER) hub = the only source of this fuel. Supplies the five regional load nodes through the X_pp_other_transit links. Added 2026-12-02 (same hub-transit-load pattern as ATF and petcoke).",
+                    "#price_currencySource": "Million Rupees per MWh carrier. One segment = import price with tax <- 0_India5region_PIERinfo2041.xlsx DEC_Info PP_OTHER INDIA, data year 2030: (ImportPrice 42618.1852 * (1 + AVTaxOHImp 0.205) + FixedTaxOHImp 0) Rs/t / 11.164800089318403 MWh/t (40.19328 GJ/t, PIER PhysicalDerivedCarriers energy density) / 1e6. Domestic refinery supply not modelled (import price + tax, same as ATF and petcoke). max = DEC_ImpConstraints MaxImport 12.597 Mt * 40.19328 PJ/Mt * 277777.78 MWh/PJ (annual MWh as the existing hubs; applied per time step, FINDINGS K2, does not bind). Data years as ATF/petcoke: 2024, 2024, 2030, 2040, then 2041 held flat for 2051-2076. FULL PRECISION.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0.0045997163187124429,
+                            "min": 0, "max": 140642986.72514391
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "PPOther",
+            "global_data": {
+                "time_interval": "PPOther",
+                "#note": "Regional other petroleum products (PP_OTHER) nodes: carry the regional non-power demand (system/demand/PP_OTHER/). Supplied only from pp_other_hub_NAT through the X_pp_other_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "pp_other_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PP_OTHER_demand_NR",
+                            "path": "system/demand/PP_OTHER/PP_OTHER_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "pp_other_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PP_OTHER_demand_NER",
+                            "path": "system/demand/PP_OTHER/PP_OTHER_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "pp_other_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PP_OTHER_demand_ER",
+                            "path": "system/demand/PP_OTHER/PP_OTHER_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "pp_other_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PP_OTHER_demand_WR",
+                            "path": "system/demand/PP_OTHER/PP_OTHER_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "pp_other_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "PP_OTHER_demand_SR",
+                            "path": "system/demand/PP_OTHER/PP_OTHER_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "NaphthaFeed",
+            "global_data": {
+                "time_interval": "NaphthaFeed",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "naphtha_feed_hub_NAT",
+                    "#note": "National naphtha feedstock hub = the only source of this fuel. Supplies the five regional load nodes through the X_naphtha_feed_transit links. Added 2026-12-02.",
+                    "#price_currencySource": "PLACEHOLDER - no price, resource limit or energy density for this fuel in the PIER info workbook (DEC_Info / DEC_ImpConstraints / EC_Transfers have no rows for NAPHTHA_FEED). One segment, price 0, no max (= unlimited, MacroEnergy default Inf), same as ethane feed. Replace when data is available.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0,
+                            "min": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "NaphthaFeed",
+            "global_data": {
+                "time_interval": "NaphthaFeed",
+                "#note": "Regional naphtha feedstock nodes: carry the regional non-power demand (system/demand/NAPHTHA_FEED/). Supplied only from naphtha_feed_hub_NAT through the X_naphtha_feed_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "naphtha_feed_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NAPHTHA_FEED_demand_NR",
+                            "path": "system/demand/NAPHTHA_FEED/NAPHTHA_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naphtha_feed_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NAPHTHA_FEED_demand_NER",
+                            "path": "system/demand/NAPHTHA_FEED/NAPHTHA_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naphtha_feed_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NAPHTHA_FEED_demand_ER",
+                            "path": "system/demand/NAPHTHA_FEED/NAPHTHA_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naphtha_feed_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NAPHTHA_FEED_demand_WR",
+                            "path": "system/demand/NAPHTHA_FEED/NAPHTHA_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "naphtha_feed_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NAPHTHA_FEED_demand_SR",
+                            "path": "system/demand/NAPHTHA_FEED/NAPHTHA_FEED_2031.csv"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "NGFeed",
+            "global_data": {
+                "time_interval": "NGFeed",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ng_feed_hub_NAT",
+                    "#note": "National natural gas feedstock hub = the only source of this fuel. Supplies the five regional load nodes through the X_ng_feed_transit links. Added 2026-12-02.",
+                    "#price_currencySource": "PLACEHOLDER - no price, resource limit or energy density for this fuel in the PIER info workbook (DEC_Info / DEC_ImpConstraints / EC_Transfers have no rows for NG_FEED). One segment, price 0, no max (= unlimited, MacroEnergy default Inf), same as ethane feed. Replace when data is available.",
+                    "supply": {
+                        "segment1": {
+                            "price": 0,
+                            "min": 0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "NGFeed",
+            "global_data": {
+                "time_interval": "NGFeed",
+                "#note": "Regional natural gas feedstock nodes: carry the regional non-power demand (system/demand/NG_FEED/). Supplied only from ng_feed_hub_NAT through the X_ng_feed_transit links. No non-served demand (same as the other added fuels). Added 2026-12-02.",
+                "constraints": {
+                    "BalanceConstraint": true
+                }
+            },
+            "instance_data": [
+                {
+                    "id": "ng_feed_load_NR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NG_FEED_demand_NR",
+                            "path": "system/demand/NG_FEED/NG_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ng_feed_load_NER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NG_FEED_demand_NER",
+                            "path": "system/demand/NG_FEED/NG_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ng_feed_load_ER",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NG_FEED_demand_ER",
+                            "path": "system/demand/NG_FEED/NG_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ng_feed_load_WR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NG_FEED_demand_WR",
+                            "path": "system/demand/NG_FEED/NG_FEED_2031.csv"
+                        }
+                    }
+                },
+                {
+                    "id": "ng_feed_load_SR",
+                    "demand": {
+                        "timeseries": {
+                            "header": "NG_FEED_demand_SR",
+                            "path": "system/demand/NG_FEED/NG_FEED_2031.csv"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

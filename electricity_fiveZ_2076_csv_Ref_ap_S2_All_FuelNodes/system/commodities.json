@@ -1,0 +1,25 @@
+{
+    "commodities": [
+        "NaturalGas",
+        "Electricity",
+        "Coal",
+        "Uranium",
+        "Biomass",
+        {"name": "Biomass_Waste", "acts_like": "Biomass"},
+        "Biogas",
+        "Crude",
+        "CokingCoal",
+        "Petcoke",
+        "ATF",
+        "EthaneFeed",
+        "MS",
+        "HSD",
+        "LPG",
+        "PPOther",
+        "NaphthaFeed",
+        "NGFeed",
+        "Hydrogen",
+        "CO2",
+        "CO2Captured"
+    ]
+}

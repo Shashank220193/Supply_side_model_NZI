@@ -1,0 +1,51 @@
+{
+    "HoursPerSubperiod": {
+        "NaturalGas": 24,
+        "Biomass": 24,
+        "Biogas": 24,
+        "Crude": 24,
+        "CokingCoal": 24,
+        "Petcoke": 24,
+        "ATF": 24,
+        "EthaneFeed": 24,
+        "MS": 24,
+        "HSD": 24,
+        "LPG": 24,
+        "PPOther": 24,
+        "NaphthaFeed": 24,
+        "NGFeed": 24,
+        "Hydrogen": 24,
+        "CO2": 24,
+        "Electricity": 24,
+		"Coal": 24,
+        "Uranium": 24,
+        "CO2Captured": 24
+    },
+    "HoursPerTimeStep": {
+        "NaturalGas": 1,
+        "Biomass": 1,
+        "Biogas": 1,
+        "Crude": 1,
+        "CokingCoal": 1,
+        "Petcoke": 1,
+        "ATF": 1,
+        "EthaneFeed": 1,
+        "MS": 1,
+        "HSD": 1,
+        "LPG": 1,
+        "PPOther": 1,
+        "NaphthaFeed": 1,
+        "NGFeed": 1,
+        "Hydrogen": 1,
+        "CO2": 1,
+        "Electricity": 1,
+		"Coal": 1,
+        "Uranium": 1,
+        "CO2Captured": 1
+    },
+    "NumberOfSubperiods": 12,
+    "SubPeriodMap": {
+        "path": "system/Period_map_288.csv"
+    },
+    "TotalHoursModeled": 8760
+}

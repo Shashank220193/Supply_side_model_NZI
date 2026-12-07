@@ -1,0 +1,10 @@
+{
+  "MaxIter": 150,
+  "MaxCpuTime": 7200,
+  "ConvTol": 1e-4,
+  "StabParam": 0.5,
+  "StabDynamic": false,
+  "IntegerInvestment": false,
+  "Distributed": true,
+  "ExpectFeasibleSubproblems": false
+}

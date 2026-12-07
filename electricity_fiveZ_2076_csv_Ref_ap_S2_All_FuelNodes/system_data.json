@@ -1,0 +1,183 @@
+{
+    "case": [
+        {
+            "#period": "1, 2023",
+            "#note": "Legacy-fleet-only initialization period; cost/O&M fields cross-checked against the authoritative annual ECT_*/EST_* cost dataset ('Inputs costs for MACRO', year 2024 proxy, since the source starts at 2024). The intentional 'half lifetime' convention for the aggregate legacy fleet (lifetime/discharge_lifetime fields only, e.g. Coal=20 vs a full build's 40) is preserved unchanged, per the pre-existing '#lifetime' comment in these files.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2023"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2023.json"
+            }
+        },
+        {
+            "#period": "2, 2024",
+            "#note": "Technical and financial parameters cross-checked/updated against the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO') at year 2024. Nuclear SMR investment cost updated to 50.94 (was 263.23) and lifetime/capital recovery period to 30 years per this same source.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2024"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2024.json"
+            }
+        },
+        {
+            "#period": "3, 2031",
+            "#note": "Technical and financial parameters cross-checked/updated against the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO') at year 2030. Nuclear SMR investment cost updated to 50.94 (was 263.23) and lifetime/capital recovery period to 30 years per this same source.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2031"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2031.json"
+            }
+        },
+        {
+            "#period": "4, 2041",
+            "#note": "Technical and financial parameters (investment cost, fixed/variable O&M, WACC, lifetime, capital recovery period) rebuilt from the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO') at year 2040, superseding the earlier PIER2.0-period-6-derived values. Nuclear SMR investment cost updated to 50.94 (was 263.23) and lifetime/capital recovery period to 30 years per this same source. Capacity bounds (min/max_capacity) are unchanged from the prior PIER2.0-derived rebuild. Exception: VRE (solar/wind) and Biomass new-build capacity bounds retain the earlier 2035-2041 interpolated estimate, since no regional capacity-addition data exists beyond 2041 for these technologies.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2041"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2041.json"
+            }
+        },
+        {
+            "#period": "5, 2051",
+            "#note": "Rebuilt from the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO'). Thermal/nuclear/hydro technologies use flat, time-invariant costs per this source (Nuclear SMR corrected to 50.94 investment cost / 30-year lifetime, was 263.23/40yr). Storage (batteries, pumped hydro) is re-priced to this period's own year (real 2050 cost, not frozen). VRE (solar/wind) carries forward its legacy/2024/2030/2040 vintage rows unchanged (each locked at its own historical build-year cost, with stale '_p4'/'_p7' id labels renamed to '_2030'/'_2040' and re-priced/re-referenced to the correct year) and adds a new 2050-vintage new-build row at this period's real (lower) cost, with an unconstrained capacity ceiling (min=0, matching the existing ~50,000-100,000 MW per-region convention) since no regional capacity-addition data exists beyond 2041. Biomass also gets a new 2050-vintage new-build row, re-priced from the same authoritative dataset at 2050, but with its capacity bounds (max/min_capacity) and all other technical parameters (efficiency, emission rate, availability profile, etc.) held identical to the existing 2040-vintage row - i.e. frozen at 2041-era technical assumptions, since biomass availability is feedstock/resource-constrained and no growth data exists beyond 2041; only cost/finance fields are updated for this new vintage. Transmission remains frozen at 2041 values - no cost data for transmission was available in this rebuild.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2051"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2051.json"
+            }
+        },
+        {
+            "#period": "6, 2061",
+            "#note": "Rebuilt from the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO'). Thermal/nuclear/hydro technologies use flat, time-invariant costs per this source (Nuclear SMR corrected to 50.94 investment cost / 30-year lifetime, was 263.23/40yr). Storage (batteries, pumped hydro) is re-priced to this period's own year (real 2060 cost, not frozen). VRE (solar/wind) carries forward legacy/2024/2030/2040/2050 vintage rows unchanged (each locked at its own historical build-year cost) and adds a new 2060-vintage new-build row at this period's real (lower) cost, with an unconstrained capacity ceiling (min=0, matching the existing ~50,000-100,000 MW per-region convention) since no regional capacity-addition data exists beyond 2041. Biomass carries forward its legacy/2024/2040/2050 vintage rows unchanged and adds a new 2060-vintage new-build row, re-priced from the same authoritative dataset at 2060, but with its capacity bounds (max/min_capacity) and all other technical parameters (efficiency, emission rate, availability profile, etc.) held identical to the existing 2040-vintage row - i.e. frozen at 2041-era technical assumptions, since biomass availability is feedstock/resource-constrained and no growth data exists beyond 2041; only cost/finance fields are updated for each new biomass vintage. Transmission remains frozen at 2041 values - no cost data for transmission was available in this rebuild.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2061"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2061.json"
+            }
+        },
+        {
+            "#period": "7, 2071",
+            "#note": "Rebuilt from the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO'). Thermal/nuclear/hydro technologies use flat, time-invariant costs per this source (Nuclear SMR corrected to 50.94 investment cost / 30-year lifetime, was 263.23/40yr). Storage (batteries, pumped hydro) is re-priced to this period's own year (real 2070 cost, not frozen). VRE (solar/wind) carries forward legacy/2024/2030/2040/2050/2060 vintage rows unchanged (each locked at its own historical build-year cost) and adds a new 2070-vintage new-build row at this period's real (lower) cost, with an unconstrained capacity ceiling (min=0, matching the existing ~50,000-100,000 MW per-region convention) since no regional capacity-addition data exists beyond 2041. Biomass carries forward its legacy/2024/2040/2050/2060 vintage rows unchanged and adds a new 2070-vintage new-build row, re-priced from the same authoritative dataset at 2070, but with its capacity bounds (max/min_capacity) and all other technical parameters (efficiency, emission rate, availability profile, etc.) held identical to the existing 2040-vintage row - i.e. frozen at 2041-era technical assumptions, since biomass availability is feedstock/resource-constrained and no growth data exists beyond 2041; only cost/finance fields are updated for each new biomass vintage. Transmission remains frozen at 2041 values - no cost data for transmission was available in this rebuild.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2071"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2071.json"
+            }
+        },
+        {
+            "#period": "8, 2076",
+            "#note": "Rebuilt from the authoritative annual ECT_*/EST_* cost dataset (2024-2076, 'Inputs costs for MACRO'). Thermal/nuclear/hydro technologies use flat, time-invariant costs per this source (Nuclear SMR corrected to 50.94 investment cost / 30-year lifetime, was 263.23/40yr). Storage (batteries, pumped hydro) is re-priced to this period's own year (real 2076 cost, not frozen). VRE (solar/wind) carries forward legacy/2024/2030/2040/2050/2060/2070 vintage rows unchanged (each locked at its own historical build-year cost) and adds a new 2076-vintage new-build row at this period's real (lower) cost, with an unconstrained capacity ceiling (min=0, matching the existing ~50,000-100,000 MW per-region convention) since no regional capacity-addition data exists beyond 2041. Biomass carries forward its legacy/2024/2040/2050/2060/2070 vintage rows unchanged and adds a new 2076-vintage new-build row, re-priced from the same authoritative dataset at 2076, but with its capacity bounds (max/min_capacity) and all other technical parameters (efficiency, emission rate, availability profile, etc.) held identical to the existing 2040-vintage row - i.e. frozen at 2041-era technical assumptions, since biomass availability is feedstock/resource-constrained and no growth data exists beyond 2041; only cost/finance fields are updated for each new biomass vintage. Transmission remains frozen at 2041 values - no cost data for transmission was available in this rebuild.",
+            "commodities": {
+                "path": "system/commodities.json"
+            },
+            "locations": {
+                "path": "system/locations.json"
+            },
+            "settings": {
+                "path": "settings/macro_settings.json"
+            },
+            "assets": {
+                "path": "assets/2076"
+            },
+            "time_data": {
+                "path": "system/time_data.json"
+            },
+            "nodes": {
+                "path": "system/nodes/nodes_2076.json"
+            }
+        }
+    ],
+    "settings": {
+        "path": "settings/case_settings.json"
+    }
+}
