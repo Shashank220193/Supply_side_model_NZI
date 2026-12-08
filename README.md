@@ -1,5 +1,5 @@
-7/12/2026
-**sp- Added the zip file of supply side model with all the added fuels**
+**7/12/2026
+**sp- Added the zip file of supply side model with all the added fuels****
 # electricity_fiveZ_2076_csv_Ref_ap_S2_All_FuelNodes
 
 A MacroEnergy.jl capacity-expansion model of India's energy system, split into five regions (NR, NER, ER, WR, SR). It plans 2023 to 2076 over eight investment periods (2023, 2024, 2031, 2041, 2051, 2061, 2071, 2076) and is solved as a single monolithic linear program.
