@@ -1,4 +1,0 @@
-case_name,commodity,zone,resource_id,component_id,type,variable,year,value
-missing,all,all,all,all,Cost,FixedCost,missing,1.6421422268812504e8
-missing,all,all,all,all,Cost,VariableCost,missing,6.372033043860674e8
-missing,all,all,all,all,Cost,TotalCost,missing,8.014175270741924e8

@@ -1,8 +1,0 @@
-{
-    "status": "OK",
-    "case_path": "C:\\Users\\shash\\NZI_Macro\\electricity_fiveZ_2076_csv_Ref_ap_S2_All_FuelNodes",
-    "timestamp": "2026-12-02T19:09:38.548",
-    "elapsed_seconds": 904.73,
-    "output_path": "C:\\Users\\shash\\NZI_Macro\\electricity_fiveZ_2076_csv_Ref_ap_S2_All_FuelNodes\\results_001",
-    "termination_status": "OPTIMAL"
-}
