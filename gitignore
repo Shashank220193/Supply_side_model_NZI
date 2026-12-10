@@ -1,6 +1,11 @@
 
 results/*
 results*
+results*/*
+results_001*
+results_001/*
 
 user_additions*
 user_additions/*
+
+*.log
